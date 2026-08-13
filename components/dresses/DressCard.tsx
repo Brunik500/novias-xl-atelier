@@ -10,21 +10,35 @@ interface DressCardProps {
 export default function DressCard({ dress }: DressCardProps) {
   return (
     <article className="dress-card">
-      <Link href={`/vestidos/${dress.slug}`}>
+      <Link
+        className="dress-card-link"
+        href={`/vestidos/${dress.slug}`}
+      >
         <div className="dress-card-image">
           <Image
             src={dress.heroImage}
             alt={dress.name}
             width={500}
             height={700}
+            sizes="(max-width: 640px) 100vw, (max-width: 1199px) 50vw, 33vw"
           />
+
+          <span className="dress-card-badge">
+            {dress.category}
+          </span>
         </div>
 
         <div className="dress-card-content">
-          <h3>{dress.name}</h3>
-          <p>Vestido {dress.category}</p>
-          <span className="dress-link">
-            Descubrir vestido →
+          <div className="dress-card-heading">
+            <p className="dress-card-eyebrow">
+              Diseño Novias XL
+            </p>
+            <h2>{dress.name}</h2>
+          </div>
+
+          <span className="dress-card-cta">
+            Descubrir vestido
+            <span aria-hidden="true">→</span>
           </span>
         </div>
       </Link>
