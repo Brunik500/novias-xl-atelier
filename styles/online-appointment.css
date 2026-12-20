@@ -1,0 +1,86 @@
+.online-page { overflow: hidden; }
+.online-page section { padding: 120px 0; }
+.online-kicker { color: var(--gold); font-size: .78rem; font-weight: 600; letter-spacing: .18em; margin-bottom: 22px; text-transform: uppercase; }
+.online-hero { align-items: center; background: #F2EBE1; display: flex; min-height: 760px; padding-top: 150px !important; }
+.online-hero-inner { max-width: 1020px; }
+.online-hero h1 { font-size: clamp(3.8rem, 7vw, 6.6rem); font-weight: 400; letter-spacing: -.035em; }
+.online-hero-inner > p:not(.online-kicker) { color: var(--text-light); font-size: 1.08rem; line-height: 1.85; margin-top: 30px; max-width: 680px; }
+.online-hero .btn { margin-top: 38px; }
+.online-intro { background: var(--surface); }
+.online-narrow { margin: 0 auto; max-width: 940px; }
+.online-intro h2, .online-heading h2, .online-trust h2, .online-distance h2 { font-size: clamp(2.8rem, 5vw, 4.25rem); font-weight: 400; }
+.online-intro-copy { border-left: 1px solid var(--champagne); display: grid; gap: 22px; margin-top: 45px; padding-left: clamp(25px, 5vw, 68px); }
+.online-intro-copy p { color: var(--text-light); font-size: 1.06rem; line-height: 1.85; max-width: 720px; }
+.online-process { background: var(--background); }
+.online-heading { margin-bottom: 64px; max-width: 800px; }
+.online-process-list { list-style: none; margin: 0 auto; max-width: 1060px; }
+.online-process-list li { border-top: 1px solid var(--border); display: grid; gap: clamp(34px, 6vw, 80px); grid-template-columns: 92px minmax(0, 1fr); padding: clamp(50px, 7vw, 76px) 0; }
+.online-process-list li:last-child { border-bottom: 1px solid var(--border); }
+.online-step-symbol { align-items: center; display: flex; flex-direction: column; gap: 15px; }
+.online-step-icon { align-items: center; border: 1px solid var(--gold); border-radius: 50%; color: var(--gold); display: inline-flex; height: 72px; justify-content: center; width: 72px; }
+.online-step-icon svg { height: 29px; width: 29px; }
+.online-step-number { color: var(--text-light); font-size: .72rem; letter-spacing: .18em; padding-left: .18em; }
+.online-step-copy { max-width: 760px; }
+.online-step-copy h3 { font-size: clamp(2rem, 3.4vw, 3rem); font-weight: 400; letter-spacing: -.015em; }
+.online-step-copy p { color: var(--text-light); line-height: 1.85; margin-top: 18px; max-width: 730px; }
+.online-measurements { background: var(--surface); }
+.online-measurements-heading { margin: 0 auto; max-width: 900px; text-align: center; }
+.online-measurements-heading h2 { font-size: clamp(2.8rem, 5vw, 4.25rem); font-weight: 400; }
+.online-measurements-copy { color: var(--text-light); display: grid; font-size: 1.06rem; gap: 16px; line-height: 1.85; margin: 28px auto 0; max-width: 740px; }
+.online-guide-hint { color: var(--gold); font-family: var(--font-title); font-size: 1.15rem; margin: 54px auto 16px; text-align: center; }
+.online-guide-hint-mobile { display: none; }
+.online-guide-trigger { border: 1px solid var(--border); border-radius: 18px; display: block; margin: 0 auto; max-width: 1120px; overflow: hidden; padding: 0; width: 100%; }
+.online-guide-trigger img { height: auto; transition: transform .3s ease; width: 100%; }
+.online-guide-trigger:hover img { transform: scale(1.008); }
+.online-guide-trigger:focus-visible { border-radius: 18px; outline: 3px solid var(--gold); outline-offset: 5px; }
+.online-measurements-closing { border-top: 1px solid var(--border); margin: 70px auto 0; max-width: 850px; padding-top: 58px; text-align: center; }
+.online-measurements-closing h3 { font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 400; }
+.online-measurements-closing p { color: var(--text-light); font-size: 1.04rem; line-height: 1.85; margin: 24px auto 0; max-width: 700px; }
+.online-measurements-closing .btn { margin-top: 34px; }
+.online-guide-lightbox { align-items: center; background: rgba(28,25,22,.88); display: flex; inset: 0; justify-content: center; padding: 24px; position: fixed; z-index: 2000; }
+.online-guide-dialog { background: var(--surface); border-radius: 18px; max-height: calc(100vh - 48px); max-width: 1280px; padding: 58px 18px 18px; position: relative; width: 100%; }
+.online-guide-close { align-items: center; border: 1px solid var(--border); border-radius: 50%; color: var(--text); display: inline-flex; font-family: var(--font-body); font-size: 1.8rem; height: 40px; justify-content: center; line-height: 1; position: absolute; right: 16px; top: 10px; width: 40px; }
+.online-guide-close:hover { border-color: var(--gold); color: var(--gold); }
+.online-guide-close:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.online-guide-scroll { max-height: calc(100vh - 124px); overflow: auto; overscroll-behavior: contain; }
+.online-guide-scroll img { height: auto; min-width: 1080px; width: 100%; }
+.online-trust { background: var(--surface); text-align: center; }
+.online-trust-inner { margin: 0 auto; max-width: 920px; }
+.online-trust-copy { color: var(--text-light); display: grid; font-size: 1.06rem; gap: 12px; line-height: 1.85; margin: 28px auto 0; max-width: 720px; }
+.online-trust .btn { margin-top: 38px; }
+.online-distance { background: var(--text); color: white; text-align: center; }
+.online-distance-inner { margin: 0 auto; max-width: 900px; }
+.online-distance-inner > span { background: var(--champagne); display: block; height: 1px; margin: 0 auto 44px; width: 70px; }
+.online-distance-inner p { color: rgba(255,255,255,.78); font-size: 1.06rem; line-height: 1.85; margin: 26px auto 0; max-width: 720px; }
+@media (max-width: 900px) {
+  .online-page section { padding: 90px 0; }
+  .online-hero { min-height: 680px; padding-top: 125px !important; }
+  .online-process-list li { grid-template-columns: 82px minmax(0, 1fr); }
+  .online-step-icon { height: 64px; width: 64px; }
+  .online-step-icon svg { height: 26px; width: 26px; }
+}
+@media (max-width: 700px) {
+  .online-page section { padding: 80px 0; }
+  .online-hero { min-height: 640px; }
+  .online-hero h1 { font-size: clamp(3.05rem, 14vw, 4.35rem); }
+  .online-hero h1 br { display: none; }
+  .online-hero .btn, .online-trust .btn { width: 100%; }
+  .online-process-list li { gap: 24px; grid-template-columns: 1fr; padding: 50px 0; }
+  .online-step-symbol { flex-direction: row; gap: 17px; }
+  .online-step-icon { height: 58px; width: 58px; }
+  .online-step-icon svg { height: 24px; width: 24px; }
+  .online-step-copy h3 { font-size: clamp(1.9rem, 9vw, 2.5rem); }
+  .online-guide-hint { margin-top: 42px; }
+  .online-guide-hint-desktop { display: none; }
+  .online-guide-hint-mobile { display: inline; }
+  .online-guide-trigger { border-radius: 12px; }
+  .online-measurements-closing { margin-top: 52px; padding-top: 46px; }
+  .online-measurements-closing .btn { width: 100%; }
+  .online-guide-lightbox { align-items: stretch; padding: 10px; }
+  .online-guide-dialog { border-radius: 12px; max-height: calc(100vh - 20px); padding: 56px 10px 10px; }
+  .online-guide-scroll { max-height: calc(100vh - 86px); touch-action: pan-x pan-y; }
+  .online-guide-scroll img { min-width: 980px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .online-page *, .online-page *::before, .online-page *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}

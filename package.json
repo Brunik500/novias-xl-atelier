@@ -4,9 +4,21 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "npm run generate:galleries && npm run generate:reviews",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "postbuild": "node scripts/validate-static-export.mjs",
+    "start": "node scripts/serve-static-export.mjs",
+    "deploy:build": "npm ci && npm run lint && npm run typecheck && npm run build",
+    "validate:production": "node scripts/validate-production.mjs",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "generate:galleries": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/generate-gallery-manifest.ts",
+    "generate:reviews": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/generate-reviews.ts",
+    "images:normalize-dresses": "node scripts/normalize-dress-images.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0 <23",
+    "npm": ">=10"
   },
   "dependencies": {
     "next": "16.3.0",

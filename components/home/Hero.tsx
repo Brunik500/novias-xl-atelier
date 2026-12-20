@@ -1,8 +1,8 @@
 import Image from "next/image";
+import Link from "next/link";
 import Container from "@/components/ui/Container";
 import Section from "@/components/ui/Section";
 import Title from "@/components/ui/Title";
-import Button from "@/components/ui/Button";
 
 export default function Hero(){
   return(
@@ -11,18 +11,19 @@ export default function Hero(){
         <div className="hero">
           <div className="hero-content">
             <span className="hero-kicker">NOVIAS XL ATELIER</span>
-            <Title>Encuentra el vestido<br/>con el que siempre soñaste.</Title>
+            <Title>Un vestido que se adapte a ti.<br/>Nunca al revés.</Title>
             <p className="hero-description">
-              Elige uno de nuestra colección o diseñemos juntas un vestido completamente exclusivo para ti.
+              Queremos que esta búsqueda se sienta tranquila: un espacio donde puedas hablar con confianza y sentirte acompañada desde el comienzo.
             </p>
             <div className="hero-actions">
-              <Button>Agenda tu experiencia</Button>
-              <a href="#">Ver colección →</a>
+              <Link className="btn btn-primary" href="/agenda-tu-experiencia">Agenda tu experiencia</Link>
+              <Link className="btn btn-secondary" href="/nuestra-historia">Conoce nuestra historia</Link>
             </div>
+            <small className="hero-note">Atención personalizada · Sin compromiso · Pensado para mujeres reales</small>
           </div>
           <div className="hero-image">
             <div className="hero-photo">
-              <Image src="/images/hero/hero.jpg" alt="Novias XL Atelier" fill priority />
+              <Image src="/images/hero/hero.jpg" alt="Novia luciendo un vestido de Novias XL Atelier" fill priority sizes="(max-width: 900px) 100vw, 42vw" />
             </div>
           </div>
         </div>

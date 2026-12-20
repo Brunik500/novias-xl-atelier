@@ -1,0 +1,19 @@
+Options -Indexes
+
+DirectoryIndex index.html
+
+RewriteEngine On
+
+# URLs con barra final: /coleccion/ -> /coleccion.html
+# Debe ejecutarse incluso si existe una carpeta RSC con el mismo nombre.
+RewriteCond %{REQUEST_URI} ^/(.+)/$
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+)/$ $1.html [L]
+
+# URLs sin extensión: /coleccion -> /coleccion.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+)$ $1.html [L]
+
+ErrorDocument 404 /404.html

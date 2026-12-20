@@ -1,3 +1,0 @@
-- DressCard editorial
-- Grid 3/2/1 columnas
-- Eliminado precio de tarjeta

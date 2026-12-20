@@ -1,0 +1,174 @@
+{
+  "amaral": {
+    "hero": "/images/dresses/amaral/hero.webp",
+    "gallery": [
+      "/images/dresses/amaral/01.webp",
+      "/images/dresses/amaral/02.webp"
+    ]
+  },
+  "angel": {
+    "hero": "/images/dresses/angel/hero.webp",
+    "gallery": [
+      "/images/dresses/angel/01.webp",
+      "/images/dresses/angel/02.webp"
+    ]
+  },
+  "antonella": {
+    "hero": "/images/dresses/antonella/hero.webp",
+    "gallery": [
+      "/images/dresses/antonella/01.webp",
+      "/images/dresses/antonella/02.webp",
+      "/images/dresses/antonella/03.webp"
+    ]
+  },
+  "bruna": {
+    "hero": "/images/dresses/bruna/hero.webp",
+    "gallery": [
+      "/images/dresses/bruna/01.webp",
+      "/images/dresses/bruna/02.webp"
+    ]
+  },
+  "cristina": {
+    "hero": "/images/dresses/cristina/hero.webp",
+    "gallery": [
+      "/images/dresses/cristina/01.webp",
+      "/images/dresses/cristina/02.webp"
+    ]
+  },
+  "danielle": {
+    "hero": "/images/dresses/danielle/hero.webp",
+    "gallery": [
+      "/images/dresses/danielle/01.webp"
+    ]
+  },
+  "elisa": {
+    "hero": "/images/dresses/elisa/hero.webp",
+    "gallery": [
+      "/images/dresses/elisa/01.webp",
+      "/images/dresses/elisa/02.webp",
+      "/images/dresses/elisa/03.webp"
+    ]
+  },
+  "elsa": {
+    "hero": "/images/dresses/elsa/hero.webp",
+    "gallery": [
+      "/images/dresses/elsa/01.webp",
+      "/images/dresses/elsa/02.webp"
+    ]
+  },
+  "ema": {
+    "hero": "/images/dresses/ema/hero.webp",
+    "gallery": [
+      "/images/dresses/ema/01.webp",
+      "/images/dresses/ema/02.webp"
+    ]
+  },
+  "flowers": {
+    "hero": "/images/dresses/flowers/hero.webp",
+    "gallery": [
+      "/images/dresses/flowers/01.webp"
+    ]
+  },
+  "galadriel": {
+    "hero": "/images/dresses/galadriel/hero.webp",
+    "gallery": [
+      "/images/dresses/galadriel/01.webp",
+      "/images/dresses/galadriel/02.webp"
+    ]
+  },
+  "ignacia": {
+    "hero": "/images/dresses/ignacia/hero.webp",
+    "gallery": [
+      "/images/dresses/ignacia/01.webp",
+      "/images/dresses/ignacia/02.webp"
+    ]
+  },
+  "iris": {
+    "hero": "/images/dresses/iris/hero.webp",
+    "gallery": [
+      "/images/dresses/iris/01.webp",
+      "/images/dresses/iris/02.webp"
+    ]
+  },
+  "katherine": {
+    "hero": "/images/dresses/katherine/hero.webp",
+    "gallery": [
+      "/images/dresses/katherine/01.webp",
+      "/images/dresses/katherine/02.webp",
+      "/images/dresses/katherine/03.webp"
+    ]
+  },
+  "laura": {
+    "hero": "/images/dresses/laura/hero.webp",
+    "gallery": [
+      "/images/dresses/laura/01.webp",
+      "/images/dresses/laura/02.webp"
+    ]
+  },
+  "matilde": {
+    "hero": "/images/dresses/matilde/hero.webp",
+    "gallery": [
+      "/images/dresses/matilde/01.webp",
+      "/images/dresses/matilde/02.webp"
+    ]
+  },
+  "paula": {
+    "hero": "/images/dresses/paula/hero.webp",
+    "gallery": [
+      "/images/dresses/paula/01.webp",
+      "/images/dresses/paula/02.webp"
+    ]
+  },
+  "rayen": {
+    "hero": "/images/dresses/rayen/hero.webp",
+    "gallery": [
+      "/images/dresses/rayen/01.webp",
+      "/images/dresses/rayen/02.webp"
+    ]
+  },
+  "rose": {
+    "hero": "/images/dresses/rose/hero.webp",
+    "gallery": [
+      "/images/dresses/rose/01.webp",
+      "/images/dresses/rose/02.webp",
+      "/images/dresses/rose/03.webp",
+      "/images/dresses/rose/04.webp"
+    ]
+  },
+  "scarlett": {
+    "hero": "/images/dresses/scarlett/hero.webp",
+    "gallery": [
+      "/images/dresses/scarlett/01.webp",
+      "/images/dresses/scarlett/02.webp"
+    ]
+  },
+  "sofia": {
+    "hero": "/images/dresses/sofia/hero.webp",
+    "gallery": [
+      "/images/dresses/sofia/01.webp",
+      "/images/dresses/sofia/02.webp"
+    ]
+  },
+  "stefani": {
+    "hero": "/images/dresses/stefani/hero.webp",
+    "gallery": [
+      "/images/dresses/stefani/01.webp",
+      "/images/dresses/stefani/02.webp",
+      "/images/dresses/stefani/03.webp"
+    ]
+  },
+  "valeria": {
+    "hero": "/images/dresses/valeria/hero.webp",
+    "gallery": [
+      "/images/dresses/valeria/01.webp",
+      "/images/dresses/valeria/02.webp"
+    ]
+  },
+  "zara": {
+    "hero": "/images/dresses/zara/hero.webp",
+    "gallery": [
+      "/images/dresses/zara/01.webp",
+      "/images/dresses/zara/02.webp"
+    ]
+  }
+}

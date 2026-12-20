@@ -10,18 +10,14 @@ export default function Promise() {
 
         <div className="promise-header">
 
-          <span className="promise-kicker">
-            DISEÑADO PARA MUJERES REALES
-          </span>
+          <span className="promise-kicker">¿POR QUÉ NOVIAS XL ATELIER?</span>
 
           <h2>
-            Cada novia es única.
+            Antes del vestido, está la mujer.
           </h2>
 
           <p>
-            No creemos en vestidos estándar.
-            Creemos en mujeres reales, historias reales
-            y vestidos que reflejen exactamente quién eres.
+            Cada novia llega con una historia, expectativas y emociones distintas. Por eso, antes de mostrarte posibilidades, queremos saber quién eres y cómo quieres sentirte.
           </p>
 
         </div>
@@ -29,50 +25,16 @@ export default function Promise() {
         <div className="promise-image">
 
           <Image
-            src="/images/promise/promise1.jpg"
-            alt="Novia en Novias XL Atelier"
-            width={900}
-            height={600}
+            src="/images/promise/promise.jpg"
+            alt="Ross acompañando a una novia durante la prueba de su vestido en Novias XL Atelier"
+            width={1600}
+            height={900}
+            sizes="(max-width: 700px) calc(100vw - 48px), 1180px"
           />
 
         </div>
 
-        <div className="promise-grid">
-
-          <article>
-
-            <h3>Diseños exclusivos</h3>
-
-            <p>
-              Cada vestido refleja tu historia,
-              tu personalidad y tu estilo.
-            </p>
-
-          </article>
-
-          <article>
-
-            <h3>Atención personalizada</h3>
-
-            <p>
-              Te acompañamos desde la primera prueba
-              hasta el gran día.
-            </p>
-
-          </article>
-
-          <article>
-
-            <h3>Diseños personalizados</h3>
-
-            <p>
-              Si imaginas un vestido único,
-              podemos diseñarlo contigo.
-            </p>
-
-          </article>
-
-        </div>
+        <p className="promise-statement">Nuestra tarea no es decirte cómo deberías verte, sino ayudarte a reconocerte.</p>
 
       </Container>
 
